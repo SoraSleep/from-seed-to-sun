@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "name": "From Seed to Sun",
+    "description": "SoraSleep cinematic 3D Shanshui — one valley, one tree, nine seasons. Style locked to measured 3D landscape reference (moss island, mist cliffs, dusty-rose canopy). No seated figure.",
+    "source_references": ["attachments/9a3029f1c44a04c6d81039181116ef9d.jpg"],
+    "created_at": "2026-08-31"
+  },
+  "design_system": {
+    "color": {
+      "palette_type": "analogous",
+      "primary": { "hex": "#313934", "role": "moss island / UI surface" },
+      "secondary": { "hex": "#4a545e", "role": "mist cliff / fog" },
+      "accent": { "hex": "#bf99a9", "role": "blossom canopy — seasonal, not UI chrome" },
+      "neutral": {
+        "scale": ["#e0e0de", "#d4ddd5", "#7c848e", "#616973", "#4a545e", "#3a414c", "#313934", "#242f39"],
+        "usage": "Bone #e0e0de is overlay foreground on dark mist. Mid greys are cliffs. Ink #242f39 is overlay scrim and bark shadow."
+      },
+      "semantic": {
+        "success": "#465e4d",
+        "warning": "#937886",
+        "error": "#6b5562",
+        "info": "#5e717a"
+      },
+      "surface": {
+        "background": "#242f39",
+        "card": "#313934",
+        "elevated": "#3a414c"
+      },
+      "contrast_strategy": "bone type on dark mist scrim; never full-screen black veil",
+      "measurement": { "k": 8, "sampling": { "method": "deterministic_stratified" } },
+      "measured_palette": [
+        { "hex": "#435058", "coverage": 0.2225, "role": "background" },
+        { "hex": "#344642", "coverage": 0.1998, "role": "unassigned" },
+        { "hex": "#536067", "coverage": 0.1989, "role": "unassigned" },
+        { "hex": "#657179", "coverage": 0.1406, "role": "unassigned" },
+        { "hex": "#263434", "coverage": 0.1329, "role": "accent" },
+        { "hex": "#7f8189", "coverage": 0.0749, "role": "unassigned" },
+        { "hex": "#a898a3", "coverage": 0.0271, "role": "text" },
+        { "hex": "#e0e0de", "coverage": 0.0033, "role": "unassigned" }
+      ]
+    },
+    "typography": {
+      "type_scale": {
+        "display": { "size": "4.5rem", "weight": "400", "line_height": "1.05", "tracking": "-0.02em" },
+        "heading_1": { "size": "2.25rem", "weight": "400", "line_height": "1.15", "tracking": "-0.01em" },
+        "heading_2": { "size": "1.25rem", "weight": "400", "line_height": "1.3", "tracking": "0.02em" },
+        "heading_3": { "size": "1rem", "weight": "500", "line_height": "1.4", "tracking": "0.08em" },
+        "body": { "size": "1rem", "weight": "400", "line_height": "1.55", "tracking": "0.01em" },
+        "body_small": { "size": "0.875rem", "weight": "400", "line_height": "1.5", "tracking": "0.04em" },
+        "caption": { "size": "0.75rem", "weight": "400", "line_height": "1.4", "tracking": "0.16em" },
+        "overline": { "size": "0.6875rem", "weight": "400", "line_height": "1.2", "tracking": "0.22em" }
+      },
+      "font_families": {
+        "heading": "Cardo, Palatino, serif",
+        "body": "Josefin Sans, Segoe UI, sans-serif",
+        "mono": "Josefin Sans, sans-serif"
+      },
+      "font_style_notes": "Editorial serif for titles and mottos; tracked sans for chapter markers, nav, metadata."
+    },
+    "spacing": {
+      "base_unit": "8px",
+      "scale": [4, 8, 12, 16, 24, 32, 48, 64, 96],
+      "content_density": "spacious",
+      "section_rhythm": "one idea per viewport; large negative space for the tree"
+    },
+    "layout": {
+      "grid_system": "asymmetric editorial columns over a full-bleed WebGL stage",
+      "max_content_width": "36rem",
+      "columns": "1 overlay column, opposite the focal motif",
+      "gutter": "24px",
+      "breakpoints": { "mobile": "390px", "desktop": "1280px" },
+      "alignment_tendency": "asymmetric"
+    },
+    "shape": {
+      "border_radius": { "small": "0px", "medium": "2px", "large": "4px", "pill": "0px" },
+      "border_usage": "hairline bone at 12% on panels only",
+      "divider_style": "1px bone 14%"
+    },
+    "elevation": {
+      "shadow_style": "none",
+      "levels": { "low": "none", "medium": "none", "high": "none" },
+      "depth_cues": "atmospheric fog in 3D; overlay uses scrim not shadow"
+    },
+    "iconography": {
+      "style": "none — typography only",
+      "stroke_weight": "1px",
+      "size_scale": [12, 16],
+      "preferred_set": "none"
+    },
+    "motion": {
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "duration_scale": { "micro": "120ms", "normal": "480ms", "macro": "1800ms" },
+      "entrance_pattern": "fade + 12px rise + 4px blur, decelerate",
+      "exit_pattern": "fade + 8px rise, accelerate, 30% faster",
+      "philosophy": "cinematic"
+    },
+    "components": {
+      "button_style": "ghost bone hairline, tracked sans, no fill until hover 8%",
+      "input_style": "underline only",
+      "card_style": "unfilled editorial panel, not a card",
+      "navigation_pattern": "top-right tracked words",
+      "modal_style": "fullscreen editorial overlay, landscape remains visible",
+      "list_style": "vertical, wide tracking, no bullets",
+      "component_notes": "Never glass. Never attach UI to the tree."
+    }
+  },
+  "design_style": {
+    "aesthetic": {
+      "mood": ["quiet", "mature", "atmospheric", "literary", "resilient"],
+      "visual_metaphor": "One tree living through nine weathers in a mountain valley",
+      "era_influence": "Contemporary Chinese landscape painting + stylized 3D naturalism",
+      "genre": "luxury editorial cinematic Shanshui",
+      "personality_traits": ["patient", "unsentimental", "precise", "tender"],
+      "adjectives": ["painterly", "misty", "grounded", "unhurried"]
+    },
+    "visual_language": {
+      "complexity": "moderate",
+      "ornamentation": "none",
+      "whitespace_usage": "dominant — type sits in fog and sky",
+      "visual_weight_distribution": "tree and island carry mass; type is light",
+      "focal_strategy": "single hero element",
+      "contrast_level": "soft, fog-compressed",
+      "texture_usage": "moss, bark, grass, stone — matte, no gloss"
+    },
+    "composition": {
+      "hierarchy_method": "spatial isolation",
+      "balance_type": "asymmetric",
+      "flow_direction": "scroll deepens time; camera never flies",
+      "grouping_strategy": "one motif + one text block",
+      "negative_space_role": " mist, grass, sky as type rooms"
+    },
+    "imagery": {
+      "photo_treatment": "not photography — stylized 3D",
+      "illustration_style": "cinematic 3D Shanshui, digital gouache",
+      "graphic_elements": "none in overlay",
+      "pattern_usage": "none",
+      "image_shape": "full-bleed landscape"
+    },
+    "interaction_feel": {
+      "feedback_style": "quiet",
+      "hover_behavior": "opacity only, <100ms",
+      "transition_personality": "smooth glide",
+      "loading_style": "slow fade from mist, no spinner theatrics",
+      "microinteraction_density": "low"
+    },
+    "brand_voice_in_ui": {
+      "tone": "literary, first person without confession overload",
+      "formality": "calm",
+      "cta_style": "subtle suggestion",
+      "empty_state_approach": "the valley is the empty state",
+      "error_tone": "plain"
+    }
+  },
+  "visual_effects": {
+    "overview": {
+      "effect_intensity": "subtle-accent",
+      "performance_tier": "heavy",
+      "fallback_strategy": "static CSS editorial + freeze camera; disable fish, petals, water shader",
+      "primary_technology": "WebGL/Three.js"
+    },
+    "background_effects": {
+      "type": "none",
+      "description": "The 3D scene is the background",
+      "technology": "Three.js",
+      "params": { "color_palette": ["#4a545e"], "speed": "slow", "density": "fog", "opacity": "1", "blend_mode": "normal" }
+    },
+    "particle_systems": {
+      "enabled": true,
+      "type": "custom",
+      "description": "Sparse falling blossom petals and ground mist planes only",
+      "technology": "Three.js InstancedMesh",
+      "params": {
+        "count": 16,
+        "shape": "petal quad",
+        "size_range": "0.04-0.1",
+        "movement_pattern": "slow fall + drift",
+        "color_behavior": "dusty rose",
+        "interaction": "none",
+        "spawn_area": "canopy"
+      }
+    },
+    "3d_elements": {
+      "enabled": true,
+      "type": "scene-bg",
+      "description": "Persistent valley: rock outcrop, rooted ancient tree, grass, one path, ring lake, two koi, cliff mist. No character.",
+      "technology": "three + R3F",
+      "params": {
+        "renderer": "WebGLRenderer",
+        "lighting": "hemisphere + one sun directional, matte Lambert",
+        "camera": "scroll-lerped cinematic, lookAt tree/water",
+        "materials": "Lambert/Standard roughness 1, no env reflections",
+        "geometry": "rock outcrop, rooted tree, path strip, instanced grass, two koi",
+        "post_processing": "none except fog",
+        "interaction_model": "scroll progress only"
+      }
+    },
+    "shader_effects": {
+      "enabled": true,
+      "type": "wave",
+      "description": "Quiet water and vertical waterfall alpha scroll",
+      "technology": "GLSL",
+      "params": {
+        "uniforms": ["uTime"],
+        "vertex_manipulation": "slight water normals",
+        "fragment_output": "matte water, fog-aware",
+        "noise_type": "sine",
+        "distortion": "minimal"
+      }
+    },
+    "scroll_effects": {
+      "parallax": { "enabled": true, "layers": "foreground grass, island, cliffs, sky", "depth_range": "camera dolly only", "speed_curve": "exp lerp" },
+      "scroll_triggered_animations": { "enabled": true, "trigger_points": "nine chapter windows", "animation_type": "fade-up", "scrub_behavior": "camera scrubbed; type triggered" },
+      "scroll_morphing": { "enabled": true, "description": "treeAge 0-1 on one rig; storm wetness; never swap worlds" }
+    },
+    "text_effects": {
+      "type": "split-letter-animate",
+      "description": "Title words rise with blur; body as a block",
+      "technology": "CSS",
+      "params": { "split_strategy": "by-word", "animation_per_unit": "fade-up", "stagger": "70ms", "effect_style": "editorial" }
+    },
+    "cursor_effects": { "enabled": false, "type": "none", "description": "native cursor", "params": { "shape": "none", "size": "default", "blend_mode": "normal", "trail": false, "interaction_zone": "none" } },
+    "image_effects": { "type": "none", "description": "none", "technology": "none", "params": { "filter_pipeline": "none", "hover_transform": "none", "reveal_animation": "none", "distortion_type": "none" } },
+    "glassmorphism_neumorphism": { "enabled": false, "style": "none", "params": { "blur_radius": "0", "transparency": "0", "border_treatment": "hairline", "shadow_type": "none", "light_source_angle": "0" } },
+    "canvas_drawings": { "enabled": false, "type": "none", "description": "WebGL only", "technology": "none", "params": { "draw_method": "none", "animation_loop": "raf", "color_scheme": "measured", "responsiveness": "full", "interaction": "scroll" } },
+    "svg_animations": { "enabled": false, "type": "none", "description": "none", "params": { "animation_method": "none", "path_morphing": false, "stroke_animation": false, "filter_effects": "none" } },
+    "composite_notes": "Composition lock: ONE ancient tree rooted in a rock outcrop (not a moss cylinder island), dense green grass, ONE dirt-stone path in the foreground, exactly TWO koi swimming beside the path in the ring lake. No seated figure, no glowing lantern, no hanging ribbons, no temple stairs. Cliff waterfalls and Exp2 fog remain. Seasons change lighting/fog/canopy/wetness — camera stays wide. Palette from measured reference only."
+  }
+}
